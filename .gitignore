@@ -1,0 +1,5 @@
+# Artifacts
+_build/
+# Editors
+*.merlin
+.vscode/

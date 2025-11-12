@@ -1,0 +1,5 @@
+(library
+ (name getpass)
+ (foreign_stubs
+  (language c)
+  (names getpass_stub)))
